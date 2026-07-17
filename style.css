@@ -1,0 +1,142 @@
+
+* {
+    --main-color: #1b357e;
+    --secondary-color: #1351d8;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    display: flex;
+    flex: 1;
+}
+
+#TITULO{
+    background-color:rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+
+#navzinha{
+    display:flex;
+    flex:1;
+    justify-content: center;
+    gap:40px;
+    font-size: 20px;
+    text-decoration: none;
+}
+.ancora{
+    text-decoration: none;
+    color: rgb(0, 115, 255);
+}
+#LOGO{
+    width: 100px;
+    margin-left:30px ;
+}
+#CARRO{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    
+}
+#CARRINHO{
+    width:80%;
+    
+
+}
+#FOOTER{
+    background-color: var(--main-color);
+    width: 100%;
+    padding:10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.REDE {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: white;
+    gap: 10px;
+    padding-left: 10px;
+}
+.LOGO-PEQUENA {
+    padding-right: 20px;
+}
+.VIDEO{
+    width: 100%;
+}
+
+.VIDEO iframe {
+    width: 100%;
+}
+.main-div{
+    width:100%;
+    justify-content: center;
+}
+.CAIXINHA-CARROS{
+    display: flex;
+    justify-content: center;
+}
+.CONTACT{
+    display:flex;
+    justify-content: center;
+    height: fit-content;
+    width: 100%;
+    
+}
+
+.CONTACT img {
+    align-self: start;
+    
+}
+
+.CONTACT .FORMS {
+    display: flex;
+    flex-direction: column;
+}
+.CONTACT-CONTAINER{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+.Botão{
+    background-color:#1351d8;
+    border-radius:10px;
+    padding: 10px;
+    border: none;
+    color: white;
+    width: 50%;
+    align-self: end;
+}
+
+.FORMS {
+    gap: 5px;
+    min-width: 250px;
+    width: 20vw;
+}
+
+.FORMS input{
+    border-radius:10px;
+    height: 30px;
+    width: 100%;
+    border-color: rgb(120, 120, 120);
+   
+}
+.FORMS select{
+    border-radius:10pX;
+    border-width: 2px;
+    border-color: rgb(120, 120, 120);
+    width: 100%;
+    height: 40px;
+}
